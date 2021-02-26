@@ -1,4 +1,4 @@
-# How to create virtual environment (Windows)
+# Create virtual environment (Windows)
 
 1. Go to the root directory of the python project
    
