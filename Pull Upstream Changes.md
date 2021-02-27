@@ -1,3 +1,5 @@
+- [Setup and Pull Upstream Changes](#setup-and-pull-upstream-changes)
+  - [Additional information](#additional-information)
 # Setup and Pull Upstream Changes
 
 Step 1: Pull upstream changes
